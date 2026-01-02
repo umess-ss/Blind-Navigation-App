@@ -28,3 +28,4 @@ The app uses **object detection** and **depth estimation** to guide the user saf
 
 ## License
 This project is open-source and free to use for personal, educational, or research purposes.
+"# Blind-Navigation-App" 
