@@ -22,8 +22,10 @@ The app uses **object detection** and **depth estimation** to guide the user saf
 ---
 
 ## Contributors
+- Umesh Rajbanshi
 - Gobinda Bhandari
-
+- Ayush Khanal
+- Anish Ghimere
 ---
 
 ## License
